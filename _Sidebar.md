@@ -1,10 +1,10 @@
 ---
 
-[![](/echopen-foundation/echolab_phantom/blob/main/echopen-foundation_logo.png)](http://www.echopen.org)
+[![](/echopen-foundation/echolab_box/blob/main/echopen-foundation_logo.png)](http://www.echopen.org)
 
 ---
 
-<p align="center"><img src="/echopen-foundation/echolab_phantom/blob/main/look@me.jpg" width="30%"/></p>
+<p align="center"><img src="/echopen-foundation/echolab_box/blob/main/look@me.jpg" width="30%"/></p>
 
 # echʘlab Phantom
 
