@@ -9,7 +9,11 @@
 # echʘlab Phantom
 
 * [Home](Home)
-* WIP ...
+* [Component parts list](Nomenclature)
+* [Casing](Casing)
+* [Prototype assembly](ProtoAssembly)
+* [Software](Software)
+* [Use cases](UseCases)
 
 Links
 * [Project source files](https://github.com/echopen-foundation/echolab_box)
