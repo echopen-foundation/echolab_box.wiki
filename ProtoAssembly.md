@@ -5,5 +5,5 @@ Coming soon ...
 
 
 ---
-| [<< Casing](Casing) | [Software >>](Software) |
-| --- | --- |
+| [<< Casing](Casing) | Prototype Assembly | [Software >>](Software) |
+| --- | --- | --- |
