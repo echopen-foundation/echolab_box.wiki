@@ -5,5 +5,5 @@ Coming soon ...
 
 
 ---
-| [<< Components list](Components) | [Prototype assembly >>](ProtoAssembly) |
-| --- | --- |
+| [<< Components list](Components) | Casing | [Prototype assembly >>](ProtoAssembly) |
+| --- | --- | --- |
