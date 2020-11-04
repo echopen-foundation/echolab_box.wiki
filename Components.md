@@ -5,5 +5,5 @@ Coming soon ...
 
 
 ---
-| [<< Home](Home) | [Casing >>](Casing) |
-| --- | --- |
+| [<< Home](Home) | Components list | [Casing >>](Casing) |
+| --- | --- | --- |
