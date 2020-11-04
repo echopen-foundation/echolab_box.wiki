@@ -17,6 +17,6 @@ The goal of this project is to create a box containing all necessary components 
 We will only use common materials here. 
 
 ---
-| []() | [Components list >>](Components) |
-| --- | --- |
+| []() | Home | [Components list >>](Components) |
+| --- | --- | --- |
 
