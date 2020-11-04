@@ -9,7 +9,7 @@
 # echʘlab Phantom
 
 * [Home](Home)
-* [Component parts list](Nomenclature)
+* [Components list](Nomenclature)
 * [Casing](Casing)
 * [Prototype assembly](ProtoAssembly)
 * [Software](Software)
