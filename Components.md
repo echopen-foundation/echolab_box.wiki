@@ -1,3 +1,7 @@
+# Box block diagram
+
+![Box Block Diagram](https://github.com/echopen-foundation/echolab_box/blob/main/hardware/box_block_diagram.drawio.png)
+
 # Components list
 
 | Designation          | Quantity | Description                                                  | Supplier  | Price/unit (€ TTC) | Datasheet                                                    |
