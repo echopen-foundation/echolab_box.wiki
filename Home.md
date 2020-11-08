@@ -1,6 +1,6 @@
 # echʘlab Box
 
-<p align="center"><img src="/echopen-foundation/echolab_box/blob/main/look@me.jpg" alt="Project picture" width="30%" /></p>
+<p align="center"><img src="/echopen-foundation/echolab_box/blob/main/look@me.jpg" alt="Project picture" width="50%" /></p>
 
 | Completion date         | 2020-10-31 |
 | :---------------------- | ---------- |
