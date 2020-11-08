@@ -4,7 +4,9 @@
 
 The case is designed to be cut with a laser cutter from a 5 mm thick PMMA sheet.
 
-The assembly is made using sockets held in place by 3mm screws + nuts.
+The assembly is made using sockets held in place by 3mm screws + nuts
+
+Les plans du boitier ont été créés avec [FreeCAD](https://freecadweb.org/) le fichier se trouve sous [/echopen-foundation/echolab_box/tree/main/mechanics](/echopen-foundation/echolab_box/tree/main/mechanics)
 
 ## Cutting plan
 
