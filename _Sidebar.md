@@ -6,7 +6,7 @@
 
 <p align="center"><img src="/echopen-foundation/echolab_box/blob/main/look@me.jpg" width="30%"/></p>
 
-# echʘlab Phantom
+# echʘlab Box
 
 * [Home](Home)
 * [Components](Components)
