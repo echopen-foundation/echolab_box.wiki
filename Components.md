@@ -4,6 +4,9 @@
 
 # Components list
 
+<p align="center"><img src="https://raw.github.com/echopen-foundation/echolab_box/main/docs/img/20190922_094231.jpg" width="50%" /></p>
+
+
 | Designation          | Quantity | Description                                                  | Supplier  | Price/unit (€ TTC) | Datasheet                                                    |
 | -------------------- | -------- | ------------------------------------------------------------ | --------- | ------------------ | ------------------------------------------------------------ |
 | Software Controller  | 1        | Controller Rpi - 4GB                                         | LetMeKnow | 69                 | [Link to datasheet]([https://letmeknow,fr/shop/fr/cartes-officielles/1782-raspberry-pi-4-4gb-4053199971756,html](https://letmeknow.fr/shop/fr/cartes-officielles/1782-raspberry-pi-4-4gb-4053199971756.html)) |
