@@ -1,6 +1,6 @@
 # Box block diagram
 
-![Box Block Diagram](https://github.com/echopen-foundation/echolab_box/blob/main/hardware/box_block_diagram.drawio.png)
+<p align="center"><img src="https://raw.github.com/echopen-foundation/echolab_box/main/hardware/box_block_diagram.drawio.png" /></p>
 
 # Components list
 
@@ -29,7 +29,7 @@
 
 See : http://lecoeur-electronique.net/us-spi.html#wa-anchor-top
 
-<img src="https://github.com/echopen-foundation/echolab_box/blob/main/hardware/box_usspi_wiring_v0.png" width="66%" />
+<p align="center"><img src="https://raw.github.com/echopen-foundation/echolab_box/main/hardware/box_usspi_wiring_v0.png" width="66%" /></p>
 
 ## Option 2 : with Lit3rick ultrasound-card
 
@@ -37,7 +37,7 @@ See : https://github.com/kelu124/lit3rick
 
 On Tindie : https://www.tindie.com/products/kelu124/a-ultrasound-pulse-echo-phat-lit3rick/
 
-<img src="https://github.com/echopen-foundation/echolab_box/blob/main/hardware/box_lit3rick_wiring_v0.png" width="66%" />
+<p align="center"><img src="https://raw.github.com/echopen-foundation/echolab_box/main/hardware/box_lit3rick_wiring_v0.png" width="66%" /></p>
 
 ---
 | [<< Home](Home) | Components list | [Casing >>](Casing) |
