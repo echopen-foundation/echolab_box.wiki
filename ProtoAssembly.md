@@ -1,9 +1,10 @@
 # Prototype Assembly
 
-| List of tools needed | Where to find it? |
-| -------------------- | ----------------- |
-| Screw driver         | *(Optional)*      |
-| In Progress...       |                   |
+This first prototype is made from sheets of foam cardboard cut by hand with a cutter through templates printed on simple sheets of A4 paper.
+
+<p align="center"><img src="https://raw.github.com/echopen-foundation/echolab_box/main/docs/img/20190924_202057_2.jpg" width="50%" /></p>
+
+# Sequence
 
 | Picture                                      | Assembly instructions                 |
 | -------------------------------------------- | ------------------------------------- |
