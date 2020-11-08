@@ -7,7 +7,7 @@ This first prototype is made from sheets of foam cardboard cut by hand with a cu
 # Sequence
 
 | Picture                                      | Assembly instructions                 |
-| -------------------------------------------- | ------------------------------------- |
+| :--------------------------------------------: | ------------------------------------- |
 | <img src="https://raw.github.com/echopen-foundation/echolab_box/main/docs/img/mount_long/P1130665_tv.jpg" width="50%" /> | Hardware components  We are using M2.5x12 screws and M2.5 nuts for all the assembly |
 | <img src="https://raw.github.com/echopen-foundation/echolab_box/main/docs/img/mount_long/P1130676_tv.jpg" width="50%" /> | Mount the touch screen on the top part of the box |
 | <img src="https://raw.github.com/echopen-foundation/echolab_box/main/docs/img/mount_long/P1130689_tv.jpg" width="50%" /> | Mount the Raspberry Pi controller on the base of the casing |
