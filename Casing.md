@@ -10,7 +10,7 @@ Les plans du boitier ont été créés avec [FreeCAD](https://freecadweb.org/) l
 
 ## Cutting plan
 
-<p align="center"><img src="/echopen-foundation/echolab_box/blob/main/mechanics/build/all.svg" width="800%"/></p>
+<p align="center"><img src="/echopen-foundation/echolab_box/blob/main/mechanics/build/all.svg" width="80%"/></p>
 
 ---
 | [<< Components list](Components) | Casing | [Prototype assembly >>](ProtoAssembly) |
