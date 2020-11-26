@@ -11,7 +11,7 @@
 * [Home](Home)
 * [Components](Components)
 * [Casing](Casing)
-* [Prototype assembly](ProtoAssembly)
+  * [Prototype assembly](ProtoAssembly)
 * [Software](Software)
 * [Use cases](UseCases)
 
