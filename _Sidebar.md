@@ -15,9 +15,9 @@
 * [Software](Software)
 * [Use cases](UseCases)
 
-Links
+### Links
 * [Project source files](https://github.com/echopen-foundation/echolab_box)
-* [Other echʘlab projects](https://github.com/echopen-foundation)
+* [Other echʘlab projects](https://github.com/echopen-foundation/echolab_home/wiki)
 * [echʘpen Foundation web site](http://www.echopen.org/)
 
 ---
